@@ -123,6 +123,27 @@ Each time you submit a prompt to GitHub Copilot CLI, your monthly quota of premi
 
 For more information about how to use the GitHub Copilot CLI, see [our official documentation](https://docs.github.com/copilot/concepts/agents/about-copilot-cli).
 
+#### Using a custom “execution agent” (this repo)
+
+This repository includes a ready-to-use custom agent at `.github/agents/execution-agent.agent.md` that enforces a strict:
+
+- `🧠 Reasoning`
+- `🗂️ Plan`
+- `⚙️ Action`
+- `🔁 Reflection`
+
+workflow, and follows explicit “plan → act → evaluate” rules.
+
+To use it:
+
+```bash
+# Interactive: then run /agent execution-agent
+copilot
+
+# Non-interactive example:
+copilot --agent execution-agent --prompt "Refactor this repo to add a simple healthcheck script"
+```
+
 ## 📢 Feedback and Participation
 
 We're excited to have you join us early in the Copilot CLI journey.
